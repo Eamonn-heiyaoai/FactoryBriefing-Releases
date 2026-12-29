@@ -1,0 +1,18 @@
+﻿{
+  "FileVersion": 3,
+  "EngineAssociation": "5.6.1-CSS",
+  "Modules": [
+    {
+      "Name": "FactoryGame",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "DisableEnginePluginsByDefault": true,
+  "Plugins": [
+    {
+      "Name": "FactoryBriefing",
+      "Enabled": true
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.zip binary
+
+# Keep upstream license texts byte-for-byte, including their whitespace.
+/LICENSE whitespace=-blank-at-eol
+/docs/LICENSE whitespace=-blank-at-eof

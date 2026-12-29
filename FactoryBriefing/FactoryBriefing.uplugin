@@ -1,0 +1,30 @@
+{
+  "FileVersion": 3,
+  "Version": 13,
+  "VersionName": "2.6.0",
+  "SemVersion": "2.6.0",
+  "GameVersion": ">=588266",
+  "RequiredOnRemote": true,
+  "RemoteVersionRange": "2.6.0",
+  "FriendlyName": "Factory Briefing | 工业简报",
+  "Description": "Co-op host reports, optional nearby labels and outlines, local map and compass tracking, live machine status, recipe breakdowns, item navigation and optional inventory depletion forecasts. F7 toggles report.",
+  "Category": "Modding",
+  "CreatedBy": "Factory Briefing",
+  "CanContainContent": false,
+  "IsBetaVersion": true,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "FactoryBriefing",
+      "Type": "Runtime",
+      "LoadingPhase": "PostDefault"
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "SML",
+      "Enabled": true,
+      "SemVersion": "^3.12.1"
+    }
+  ]
+}
